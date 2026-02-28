@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ra maliya නිවුස්</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <h1>Ra maliya නිවුස්</h1>
+        <nav>
+            <ul>
+                <li><a href="                                 
+                <li><a href="#">ස්ථානීය</a></li>
+                <li><a href="                                 
+                <li><a href="#">ව්‍යාපාර</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main News Section -->
+    <section class="main-news">
+        <h2>ප්‍රධාන නිවුස්</h2>
+        <article>
+            <h3>නිවුස් 1</h3>
+            <p>නිවුස් 1 විස්තර</p>
+        </article>
+        <article>
+            <h3>නිවුස් 2</h3>
+            <p>නිවුස් 2 විස්තර</p>
+        </article>
+    </section>
+
+    <!-- Latest News Section -->
+    <section class="latest-news">
+        <h2>නවතම නිවුස්</h2>
+        <ul>
+            <li><a href="                                
+            <li><a href="#">නිවුස් 4</a></li>
+            <li><a href="#">නිවුස් 5</a></li>
+        </ul>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Ra maliya නිවුස්</p>
+    </footer>
+</body>
+</html>
